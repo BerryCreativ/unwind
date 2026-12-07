@@ -49,7 +49,8 @@ class Fetcher:
         if self.s.mode == "mock":
             if not os.path.exists(fpath):
                 raise FetchError(f"no recorded response for {label} (mock mode covers sample_positions.csv only)")
-            rec = json.load(open(fpath, encoding="utf-8"))
+            with open(fpath, encoding="utf-8") as fh:
+                rec = json.load(fh)
             eid = self._log(source, label, rec["status"], rec["recorded_at"] + " (recorded)", rec["sha256"])
             if rec["status"] != 200:
                 raise FetchError(f"{label}: HTTP {rec['status']}")
@@ -98,8 +99,9 @@ class Fetcher:
         digest = hashlib.sha256(text.encode()).hexdigest()[:16]
         if self.record:
             os.makedirs(self.dir, exist_ok=True)
-            json.dump({"source": source, "endpoint": label, "status": status, "recorded_at": fetched,
-                       "sha256": digest, "data": payload}, open(fpath, "w", encoding="utf-8"))
+            with open(fpath, "w", encoding="utf-8") as fh:
+                json.dump({"source": source, "endpoint": label, "status": status, "recorded_at": fetched,
+                           "sha256": digest, "data": payload}, fh)
         eid = self._log(source, label, status, fetched, digest)
         if status != 200:
             raise FetchError(f"{label}: HTTP {status}")
