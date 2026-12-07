@@ -1,0 +1,2603 @@
+{
+ "tool": "Unwind 0.1",
+ "generated_at": "2026-12-07T16:56:38Z",
+ "mode": "mock",
+ "wallet": null,
+ "assumptions": {
+  "fee_fallback_pct": 0.25,
+  "split_pools": 5,
+  "impact_levels": [
+   0.01,
+   0.02,
+   0.05
+  ],
+  "participation": 0.1,
+  "var_z": 1.645,
+  "min_reserve_usd": 100.0,
+  "thin_loss": 0.02,
+  "concentrated_share": 0.75,
+  "young_pool_days": 7,
+  "volatile_daily": 0.08,
+  "slow_unwind_days": 1.0,
+  "router_gap": 0.01,
+  "mark_gap": 0.01
+ },
+ "positions": [
+  {
+   "mint": "So11111111111111111111111111111111111111112",
+   "label": "SOL",
+   "symbol": "SOL",
+   "name": "Wrapped SOL",
+   "amount": 490.0,
+   "price_usd": 60.16,
+   "solana": {
+    "found": true,
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "decimals": 9,
+    "supply": 0.0,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "evidence": "E3"
+   },
+   "evidence": [
+    "E1",
+    "E2",
+    "E4",
+    "E5",
+    "E6"
+   ],
+   "onchain_price_usd": 61.213483656,
+   "aggregated_price_usd": 60.16,
+   "mark_source": "CoinGecko aggregated price",
+   "onchain_vs_aggregated": 0.01751136396276598,
+   "decimals": 9,
+   "value_usd": 29478.399999999998,
+   "excluded_pools": 16,
+   "excluded_reserve_usd": 12119957464.9874,
+   "excluded_top": [
+    {
+     "address": "HWwd82pM8UbLybbBMfCnBKJNikThREAF8nHTh9Jp9g8c",
+     "name": "MONERO / SOL",
+     "dex": "raydium-clmm",
+     "reserve_usd": 1917936331.6093,
+     "depth_usd": 958968165.80465,
+     "volume_24h_usd": 3276939.00253235,
+     "created_at": "2026-12-05T21:51:01Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "9yHGU79kpoPjjtWhrbdtNNyyDj2nzBQYsVezh4q4G1Si",
+     "name": "MONERO / SOL",
+     "dex": "raydium-clmm",
+     "reserve_usd": 1916258347.3278,
+     "depth_usd": 958129173.6639,
+     "volume_24h_usd": 3345516.30782372,
+     "created_at": "2026-12-06T22:39:32Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "3Hs75kjRUiULNiVnMp1VhSQA9ff48uye6sTMgnRVhLEM",
+     "name": "MONERO / SOL",
+     "dex": "raydium-clmm",
+     "reserve_usd": 1864825350.6067,
+     "depth_usd": 932412675.30335,
+     "volume_24h_usd": 3681929.08998835,
+     "created_at": "2026-12-06T19:17:37Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "router": {
+    "in_amount_raw": 490000000000,
+    "out_usdc": 29484.461525,
+    "loss": -0.00020562598377127372,
+    "price_impact_pct": 0.0,
+    "route": [
+     "BisonFi",
+     "Hadron",
+     "BisonFi",
+     "Byreal"
+    ],
+    "evidence": "E6"
+   },
+   "pools": [
+    {
+     "address": "Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE",
+     "name": "SOL / USDC",
+     "dex": "orca",
+     "reserve_usd": 14287411.723,
+     "depth_usd": 7143705.8615,
+     "volume_24h_usd": 86908371.6168147,
+     "created_at": "2026-05-01T00:00:06Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "58oQChx4yWmvKdwLLZzBi4ChoCc2fqCUWBkwMihLYQo2",
+     "name": "SOL / USDC",
+     "dex": "raydium",
+     "reserve_usd": 9724274.8351,
+     "depth_usd": 4862137.41755,
+     "volume_24h_usd": 2440903.38150564,
+     "created_at": "2026-05-01T00:00:00Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "3ucNos4NbumPLZNWztqGHNFFgkHeRMBQAVemeeomsUxv",
+     "name": "SOL / USDC",
+     "dex": "raydium-clmm",
+     "reserve_usd": 4717489.6964,
+     "depth_usd": 2358744.8482,
+     "volume_24h_usd": 18949808.0482955,
+     "created_at": "2026-05-01T00:00:00Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "5rCf1DM8LjKTw4YqhnoLcngyZYeNnQqztScTogYHAS6",
+     "name": "SOL / USDC",
+     "dex": "meteora",
+     "reserve_usd": 2901095.2398,
+     "depth_usd": 1450547.6199,
+     "volume_24h_usd": 16240776.259806,
+     "created_at": "2026-05-01T00:00:06Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "candles": [
+    [
+     1794009600,
+     89.80837763386769
+    ],
+    [
+     1794096000,
+     86.33794166162596
+    ],
+    [
+     1794182400,
+     86.72081401359817
+    ],
+    [
+     1794268800,
+     83.28532676503472
+    ],
+    [
+     1794355200,
+     83.24213937325469
+    ],
+    [
+     1794441600,
+     81.51308504546067
+    ],
+    [
+     1794528000,
+     78.01760477906015
+    ],
+    [
+     1794614400,
+     70.16264579833333
+    ],
+    [
+     1794700800,
+     72.64953329826756
+    ],
+    [
+     1794787200,
+     71.45780673957455
+    ],
+    [
+     1794873600,
+     75.01825819294301
+    ],
+    [
+     1794960000,
+     73.72199798289829
+    ],
+    [
+     1795046400,
+     73.03733037862568
+    ],
+    [
+     1795132800,
+     68.87477778522342
+    ],
+    [
+     1795219200,
+     69.9594413986261
+    ],
+    [
+     1795305600,
+     70.57970199545173
+    ],
+    [
+     1795392000,
+     71.85877334049253
+    ],
+    [
+     1795478400,
+     69.8777199903741
+    ],
+    [
+     1795564800,
+     70.40781999059541
+    ],
+    [
+     1795651200,
+     70.73720418443949
+    ],
+    [
+     1795737600,
+     71.45325652379924
+    ],
+    [
+     1795824000,
+     70.58211453679935
+    ],
+    [
+     1795910400,
+     71.24856737174842
+    ],
+    [
+     1795996800,
+     72.61761364185986
+    ],
+    [
+     1796083200,
+     72.54221871451593
+    ],
+    [
+     1796169600,
+     70.44910976830984
+    ],
+    [
+     1796256000,
+     68.74258442253976
+    ],
+    [
+     1796342400,
+     57.53421021817736
+    ],
+    [
+     1796428800,
+     56.53948460123258
+    ],
+    [
+     1796515200,
+     61.22615358861111
+    ],
+    [
+     1796601600,
+     60.209788026343716
+    ]
+   ],
+   "deepest_pool_age_days": 220.7059375,
+   "pool_count": 4,
+   "deepest_depth_usd": 7143705.8615,
+   "deepest_fee_pct": 0.25,
+   "deepest_share": 0.4517005718896435,
+   "deepest_loss": 0.006589047836662698,
+   "split_depth_usd": 15815135.74715,
+   "split_fee_pct": 0.25,
+   "split_loss": 0.0043511860492533305,
+   "split_cost_usd": 128.26600283430938,
+   "max_size_usd": {
+    "1%": 159748.84593080808,
+    "2%": 322757.87239081634,
+    "5%": 832375.5656394737
+   },
+   "volume_24h_usd": 124539859.30642185,
+   "days_to_unwind": 0.002366985169580961,
+   "daily_vol": 0.046035661344567276,
+   "return_days": 30,
+   "var95_1d_usd": 2232.359816779593,
+   "max_drawdown": 0.3704430912700182,
+   "worst_day": -0.1630484844076845,
+   "router_loss": -0.00020562598377127372,
+   "exit_loss": 0.0,
+   "exit_source": "router quote",
+   "exit_cost_usd": 0.0,
+   "liquidity_adjusted_usd": 29478.399999999998,
+   "router_impact": 0.0,
+   "mark_gap": -0.00020562598377127372,
+   "flags": []
+  },
+  {
+   "mint": "JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "label": "JUP",
+   "symbol": "JUP",
+   "name": "Jupiter",
+   "amount": 123000.0,
+   "price_usd": 0.203158,
+   "solana": {
+    "found": true,
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "decimals": 6,
+    "supply": 6861485377.841291,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "evidence": "E3"
+   },
+   "evidence": [
+    "E1",
+    "E2",
+    "E7",
+    "E8",
+    "E9"
+   ],
+   "onchain_price_usd": 0.2040131929,
+   "aggregated_price_usd": 0.203158,
+   "mark_source": "CoinGecko aggregated price",
+   "onchain_vs_aggregated": 0.00420949654948366,
+   "decimals": 6,
+   "value_usd": 24988.434,
+   "excluded_pools": 5,
+   "excluded_reserve_usd": 215400.07319999998,
+   "excluded_top": [
+    {
+     "address": "3xNGdc58axYtrJ64STQz5TrdQWVtWHLR888iRBbWZnEe",
+     "name": "MET / JUP",
+     "dex": "meteora",
+     "reserve_usd": 111555.0814,
+     "depth_usd": 55777.5407,
+     "volume_24h_usd": 34949.3631514349,
+     "created_at": "2025-10-25T12:43:00Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "BEsACCmWexHxALNXE66XWWm2U1BmK41p541uAPz8dKcA",
+     "name": "SHACK / JUP",
+     "dex": "meteora-damm-v2",
+     "reserve_usd": 43908.1364,
+     "depth_usd": 21954.0682,
+     "volume_24h_usd": 1123.7359126154,
+     "created_at": "2025-07-21T19:43:03Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "EoFtFBgdBXzKeqZc5dtYGvnKicWEvfEZGTZQM9eFTJ6b",
+     "name": "MET / JUP",
+     "dex": "meteora",
+     "reserve_usd": 29731.499,
+     "depth_usd": 14865.7495,
+     "volume_24h_usd": 22659.908477522,
+     "created_at": "2025-10-28T04:02:00Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "router": {
+    "in_amount_raw": 123000000000,
+    "out_usdc": 24889.805086,
+    "loss": 0.003946982592026416,
+    "price_impact_pct": 0.32760884468140294,
+    "route": [
+     "Whirlpool",
+     "Scorch",
+     "Meteora DLMM",
+     "Whirlpool",
+     "BisonFi"
+    ],
+    "evidence": "E9"
+   },
+   "pools": [
+    {
+     "address": "C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg",
+     "name": "JUP / SOL",
+     "dex": "meteora",
+     "reserve_usd": 1392528.4857,
+     "depth_usd": 696264.24285,
+     "volume_24h_usd": 1178141.99646326,
+     "created_at": "2024-03-19T03:11:43Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "C1MgLojNLWBKADvu9BHdtgzz1oZX4dZ5zGdGcgvvW8Wz",
+     "name": "JUP / SOL",
+     "dex": "orca",
+     "reserve_usd": 421295.8231,
+     "depth_usd": 210647.91155,
+     "volume_24h_usd": 1896559.29522226,
+     "created_at": "2026-05-01T00:00:03Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "2QrWsSWrGvoAqkDC5XSGqjS752RWLaopqAaGrbugSxBL",
+     "name": "JUP / JitoSOL",
+     "dex": "meteora",
+     "reserve_usd": 303336.2642,
+     "depth_usd": 151668.1321,
+     "volume_24h_usd": 43650.5968535258,
+     "created_at": "2024-03-19T03:11:43Z",
+     "side": "base",
+     "pair": "JitoSOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "HfgjZDmexhFVD28Vkb1NbQwWeXP3uDcVTLPjSGHmRHhL",
+     "name": "JUP / USDC",
+     "dex": "meteora",
+     "reserve_usd": 182051.595,
+     "depth_usd": 91025.7975,
+     "volume_24h_usd": 147421.737686011,
+     "created_at": "2024-05-27T22:12:00Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "HdsFGjjY46twFKjqHqUyT2bnRS4XCo1HaExts5CSNprU",
+     "name": "JUP / SOL",
+     "dex": "meteora",
+     "reserve_usd": 165349.5762,
+     "depth_usd": 82674.7881,
+     "volume_24h_usd": 94560.4537873213,
+     "created_at": "2024-04-24T11:12:00Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "6cDtJkcJKFEsGDhptmgvy3XtbwyRqnW3GoGcmnwVzJ7U",
+     "name": "JUP / bSOL",
+     "dex": "meteora",
+     "reserve_usd": 159709.5347,
+     "depth_usd": 79854.76735,
+     "volume_24h_usd": 23696.9536602447,
+     "created_at": "2024-03-19T03:11:43Z",
+     "side": "base",
+     "pair": "bSOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "AUgbdzNob9S8MiVHm4Qruqz3VsZGoqtMZnSzv45juDbL",
+     "name": "JUP / USDC",
+     "dex": "meteora",
+     "reserve_usd": 78894.112,
+     "depth_usd": 39447.056,
+     "volume_24h_usd": 1205.8705997151,
+     "created_at": "2024-03-19T03:11:43Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "Et6HnPjetV8AzmxNAfzKJ6ax5VM82ZB7phY465Ns5iZW",
+     "name": "JUP / USDC",
+     "dex": "zerofi",
+     "reserve_usd": 66334.1742,
+     "depth_usd": 33167.0871,
+     "volume_24h_usd": 644839.179940529,
+     "created_at": "2026-06-16T00:25:35Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "4Ui9QdDNuUaAGqCPcDSp191QrixLzQiLxJ1Gnqvz3szP",
+     "name": "JUP / USDC",
+     "dex": "orca",
+     "reserve_usd": 45655.9599,
+     "depth_usd": 22827.97995,
+     "volume_24h_usd": 90320.1325431954,
+     "created_at": "2026-05-01T00:00:03Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "EZVkeboWeXygtq8LMyENHyXdF5wpYrtExRNH9UwB1qYw",
+     "name": "JUP / SOL 0.05%",
+     "dex": "raydium-clmm",
+     "reserve_usd": 45376.9037,
+     "depth_usd": 22688.45185,
+     "volume_24h_usd": 53583.1230647649,
+     "created_at": "2024-02-08T02:04:35Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "HHMcXebyUakhxnZavV9LBspv8SgsphoEbfhCjz8xPGe1",
+     "name": "JUP / USDC",
+     "dex": "meteora",
+     "reserve_usd": 20735.8491,
+     "depth_usd": 10367.92455,
+     "volume_24h_usd": 1052.2585759735,
+     "created_at": "2024-03-19T03:11:43Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "Eio6hAieGTAmKgfvbEfbnXke6o5kfEd74tqHm2Z9SFjf",
+     "name": "JUP / SOL",
+     "dex": "meteora",
+     "reserve_usd": 16058.7341,
+     "depth_usd": 8029.36705,
+     "volume_24h_usd": 61109.0613757898,
+     "created_at": "2026-05-01T00:00:03Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "BhQEFZCRnWKQ21LEt4DUby7fKynfmLVJcNjfHNqjEF61",
+     "name": "JUP / USDC",
+     "dex": "meteora",
+     "reserve_usd": 14023.2278,
+     "depth_usd": 7011.6139,
+     "volume_24h_usd": 8907.061786798,
+     "created_at": "2024-05-21T15:22:00Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "6sT1fW2omQZxvUVnfrqSULdrauZ7tGDgdBcZcZF3Fu73",
+     "name": "USDC / JUP",
+     "dex": "meteora",
+     "reserve_usd": 7930.7028,
+     "depth_usd": 3965.3514,
+     "volume_24h_usd": 8457.6067426054,
+     "created_at": "2024-07-06T18:03:51Z",
+     "side": "quote",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "CxkW5bCvdxTnmZpnmfBpAh3sSsyk7g54UiZMZnA3Rkmq",
+     "name": "JUP / USDC",
+     "dex": "meteora-dlmm-pro",
+     "reserve_usd": 1099.3424,
+     "depth_usd": 549.6712,
+     "volume_24h_usd": 16215.446671576,
+     "created_at": "2026-12-06T05:01:24Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "candles": [
+    [
+     1794009600,
+     0.2406824257009342
+    ],
+    [
+     1794096000,
+     0.231839485290889
+    ],
+    [
+     1794182400,
+     0.25142831296642887
+    ],
+    [
+     1794268800,
+     0.25287897094305384
+    ],
+    [
+     1794355200,
+     0.2527917024726907
+    ],
+    [
+     1794441600,
+     0.26540882186379344
+    ],
+    [
+     1794528000,
+     0.26492632944096217
+    ],
+    [
+     1794614400,
+     0.2494076507088902
+    ],
+    [
+     1794700800,
+     0.266897513064454
+    ],
+    [
+     1794787200,
+     0.24028562240862109
+    ],
+    [
+     1794873600,
+     0.26210374088592114
+    ],
+    [
+     1794960000,
+     0.2612637641716974
+    ],
+    [
+     1795046400,
+     0.2494410511990985
+    ],
+    [
+     1795132800,
+     0.2276404205720171
+    ],
+    [
+     1795219200,
+     0.21733464809217212
+    ],
+    [
+     1795305600,
+     0.22449112824301784
+    ],
+    [
+     1795392000,
+     0.2367001408008656
+    ],
+    [
+     1795478400,
+     0.22185403762858183
+    ],
+    [
+     1795564800,
+     0.22702590318809082
+    ],
+    [
+     1795651200,
+     0.236839277677611
+    ],
+    [
+     1795737600,
+     0.24764408073208055
+    ],
+    [
+     1795824000,
+     0.237953036149279
+    ],
+    [
+     1795910400,
+     0.24938478270487846
+    ],
+    [
+     1795996800,
+     0.24858082562243294
+    ],
+    [
+     1796083200,
+     0.2390745679883904
+    ],
+    [
+     1796169600,
+     0.2294495618631608
+    ],
+    [
+     1796256000,
+     0.23753173805494868
+    ],
+    [
+     1796342400,
+     0.1949997456097001
+    ],
+    [
+     1796428800,
+     0.1938107969019334
+    ],
+    [
+     1796515200,
+     0.21197121811523983
+    ],
+    [
+     1796601600,
+     0.20401319293173406
+    ]
+   ],
+   "deepest_pool_age_days": 993.5728819444445,
+   "pool_count": 15,
+   "deepest_depth_usd": 696264.24285,
+   "deepest_fee_pct": 0.25,
+   "deepest_share": 0.47683121711927434,
+   "deepest_loss": 0.03697585367765566,
+   "split_depth_usd": 1232280.8721,
+   "split_fee_pct": 0.25,
+   "split_loss": 0.02227689534866062,
+   "split_cost_usd": 556.6647291449129,
+   "max_size_usd": {
+    "1%": 12447.281536363638,
+    "2%": 25148.589226530614,
+    "5%": 64856.888005263165
+   },
+   "volume_24h_usd": 4269720.77497357,
+   "days_to_unwind": 0.05852474978332671,
+   "daily_vol": 0.06378708764595724,
+   "return_days": 30,
+   "var95_1d_usd": 2622.0303618453436,
+   "max_drawdown": 0.2738381310614558,
+   "worst_day": -0.1790581452126182,
+   "router_loss": 0.003946982592026416,
+   "exit_loss": 0.003946982592026416,
+   "exit_source": "router quote",
+   "exit_cost_usd": 98.62891400000102,
+   "liquidity_adjusted_usd": 24889.805086,
+   "router_impact": 0.0032760884468140293,
+   "mark_gap": 0.0006708941452123864,
+   "flags": [
+    {
+     "code": "thin",
+     "text": "Selling the whole position into the deepest pool costs about 3.7% (over 2%)."
+    },
+    {
+     "code": "router_gap",
+     "text": "The router quote loses 0.39% against the pool model's 2.23%. The quote reflects live routes right now; the model shows how cost grows with size."
+    }
+   ]
+  },
+  {
+   "mint": "EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "label": "WIF",
+   "symbol": "$WIF",
+   "name": "dogwifhat",
+   "amount": 162000.0,
+   "price_usd": 0.123629,
+   "solana": {
+    "found": true,
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "decimals": 6,
+    "supply": 998836231.072429,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "evidence": "E3"
+   },
+   "evidence": [
+    "E1",
+    "E2",
+    "E10",
+    "E11",
+    "E12"
+   ],
+   "onchain_price_usd": 0.123672683,
+   "aggregated_price_usd": 0.123629,
+   "mark_source": "CoinGecko aggregated price",
+   "onchain_vs_aggregated": 0.00035333942683357655,
+   "decimals": 6,
+   "value_usd": 20027.898,
+   "excluded_pools": 15,
+   "excluded_reserve_usd": 52586.4462,
+   "excluded_top": [
+    {
+     "address": "6YxMPqMWHVq6NNdfH2cgJFWjK6fwa5KUbixgszauenbP",
+     "name": "wifout / $WIF",
+     "dex": "raydium",
+     "reserve_usd": 19891.9849,
+     "depth_usd": 9945.99245,
+     "volume_24h_usd": 3311.66854728,
+     "created_at": "2026-09-15T14:20:58Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "7Zf5Ptm1goWbnxd4zng1T7YoH7FrjRkH5XEjkDxTNmwk",
+     "name": "USDC / $WIF",
+     "dex": "pump-fun",
+     "reserve_usd": 2511.3028,
+     "depth_usd": 1255.6514,
+     "volume_24h_usd": 2313.6408764908,
+     "created_at": "2026-12-07T00:36:59Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "2hYcrmWNXPhCfKsdh58cHLwsc21hpam5Qiy4wBNWHevF",
+     "name": "USD / $WIF",
+     "dex": "pump-fun",
+     "reserve_usd": 2470.4388,
+     "depth_usd": 1235.2194,
+     "volume_24h_usd": 4526.7896674329,
+     "created_at": "2026-12-07T00:32:48Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "router": {
+    "in_amount_raw": 162000000000,
+    "out_usdc": 19741.351092,
+    "loss": 0.014307388024444756,
+    "price_impact_pct": 1.15057927893895,
+    "route": [
+     "Raydium",
+     "Whirlpool",
+     "BisonFi",
+     "Hadron"
+    ],
+    "evidence": "E12"
+   },
+   "pools": [
+    {
+     "address": "EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx",
+     "name": "$WIF / SOL",
+     "dex": "raydium",
+     "reserve_usd": 3452757.3181,
+     "depth_usd": 1726378.65905,
+     "volume_24h_usd": 518444.965362253,
+     "created_at": "2023-11-20T20:10:04Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "D6NdKrKNQPmRZCCnG1GqXtF7MMoHB7qR6GU5TkG59Qz1",
+     "name": "$WIF / SOL",
+     "dex": "orca",
+     "reserve_usd": 88593.6068,
+     "depth_usd": 44296.8034,
+     "volume_24h_usd": 237314.927605785,
+     "created_at": "2026-05-01T00:00:06Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "6qgyDW4fHvpTAmfNZvPAuETEbVwRKFVAuuHfNzvEmPkY",
+     "name": "$WIF / SOL",
+     "dex": "orca",
+     "reserve_usd": 11224.796,
+     "depth_usd": 5612.398,
+     "volume_24h_usd": 392.012793688,
+     "created_at": "2023-12-11T23:23:03Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "CN8M75cH57DuZNzW5wSUpTXtMrSfXBFScJoQxVCgAXes",
+     "name": "$WIF / USDC",
+     "dex": "orca",
+     "reserve_usd": 6975.3371,
+     "depth_usd": 3487.66855,
+     "volume_24h_usd": 956.0173412174,
+     "created_at": "2023-12-10T19:43:03Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "4mMDQ5kG9fFrBSQeedErsUoTBhY5KKnsKWGvenXRTwSy",
+     "name": "$WIF / SOL 1%",
+     "dex": "raydium-clmm",
+     "reserve_usd": 2588.0695,
+     "depth_usd": 1294.03475,
+     "volume_24h_usd": 3079.9790391974,
+     "created_at": "2024-02-08T02:04:35Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "candles": [
+    [
+     1794009600,
+     0.16178935813937995
+    ],
+    [
+     1794096000,
+     0.15427564177495973
+    ],
+    [
+     1794182400,
+     0.15700574974642037
+    ],
+    [
+     1794268800,
+     0.1569160762186417
+    ],
+    [
+     1794355200,
+     0.1547400056741688
+    ],
+    [
+     1794441600,
+     0.1520530609163165
+    ],
+    [
+     1794528000,
+     0.14784378689398123
+    ],
+    [
+     1794614400,
+     0.12889493261124743
+    ],
+    [
+     1794700800,
+     0.1333575683969251
+    ],
+    [
+     1794787200,
+     0.13483294840573276
+    ],
+    [
+     1794873600,
+     0.1356269352219687
+    ],
+    [
+     1794960000,
+     0.13302478339731819
+    ],
+    [
+     1795046400,
+     0.13133097089071577
+    ],
+    [
+     1795132800,
+     0.12218689803606059
+    ],
+    [
+     1795219200,
+     0.11761330562817114
+    ],
+    [
+     1795305600,
+     0.12001422179695723
+    ],
+    [
+     1795392000,
+     0.12521387852823687
+    ],
+    [
+     1795478400,
+     0.1214375333621299
+    ],
+    [
+     1795564800,
+     0.12687030666776639
+    ],
+    [
+     1795651200,
+     0.135944436909578
+    ],
+    [
+     1795737600,
+     0.14345567565226094
+    ],
+    [
+     1795824000,
+     0.1359881479152029
+    ],
+    [
+     1795910400,
+     0.13687062207885042
+    ],
+    [
+     1795996800,
+     0.1398708308584919
+    ],
+    [
+     1796083200,
+     0.13654988421870512
+    ],
+    [
+     1796169600,
+     0.1372484921565201
+    ],
+    [
+     1796256000,
+     0.13525445772559508
+    ],
+    [
+     1796342400,
+     0.11536987867649641
+    ],
+    [
+     1796428800,
+     0.12163697693970178
+    ],
+    [
+     1796515200,
+     0.1273448333413818
+    ],
+    [
+     1796601600,
+     0.12367268302498005
+    ]
+   ],
+   "deepest_pool_age_days": 1112.8656944444444,
+   "pool_count": 5,
+   "deepest_depth_usd": 1726378.65905,
+   "deepest_fee_pct": 0.25,
+   "deepest_share": 0.9692932236824879,
+   "deepest_loss": 0.013911120140261635,
+   "split_depth_usd": 1781069.56375,
+   "split_fee_pct": 0.25,
+   "split_loss": 0.013564608167905057,
+   "split_cost_usd": 271.6705887967694,
+   "max_size_usd": {
+    "1%": 17990.601654040405,
+    "2%": 36348.35844387755,
+    "5%": 93740.50335526316
+   },
+   "volume_24h_usd": 760187.9021421408,
+   "days_to_unwind": 0.2634598359637557,
+   "daily_vol": 0.051440782009465585,
+   "return_days": 30,
+   "var95_1d_usd": 1694.7624592819607,
+   "max_drawdown": 0.28691305779761866,
+   "worst_day": -0.14701607165835973,
+   "router_loss": 0.014307388024444756,
+   "exit_loss": 0.014307388024444756,
+   "exit_source": "router quote",
+   "exit_cost_usd": 286.5469080000011,
+   "liquidity_adjusted_usd": 19741.351092,
+   "router_impact": 0.011505792789389499,
+   "mark_gap": 0.002801595235055257,
+   "flags": [
+    {
+     "code": "concentrated",
+     "text": "97% of usable liquidity sits in one pool."
+    }
+   ]
+  },
+  {
+   "mint": "XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+   "label": "TSLAx",
+   "symbol": "TSLAx",
+   "name": "Tesla xStock",
+   "amount": 40.7,
+   "price_usd": 368.17,
+   "solana": {
+    "found": true,
+    "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 8,
+    "supply": 229632.64814152,
+    "mint_authority": "7pt9tkctJPK7PPNQJ77GKg8ZffSF6QxoMiCFYHxrtaCj",
+    "freeze_authority": "JDq14BWvqCRFNu1krb12bcRpbGtJZ1FLEakMw6FdxJNs",
+    "evidence": "E3"
+   },
+   "evidence": [
+    "E1",
+    "E2",
+    "E13",
+    "E14",
+    "E15"
+   ],
+   "onchain_price_usd": 367.3351678223,
+   "aggregated_price_usd": 368.17,
+   "mark_source": "CoinGecko aggregated price",
+   "onchain_vs_aggregated": -0.002267518205448682,
+   "decimals": 8,
+   "value_usd": 14984.519000000002,
+   "excluded_pools": 12,
+   "excluded_reserve_usd": 145428.1334,
+   "excluded_top": [
+    {
+     "address": "8k2c9Kiavx5pbWc2dmzhL7vFp11sLgMcKFfSueq8haAh",
+     "name": "TSLA / TSLAx",
+     "dex": "meteora",
+     "reserve_usd": 66218.5316,
+     "depth_usd": 33109.2658,
+     "volume_24h_usd": 625100.874249661,
+     "created_at": "2026-10-28T03:25:27Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "2PKK3Ta1YLAY3Ce1MorU9MGaZSMrqKxcJoeb7RxtZu57",
+     "name": "OPTIMUS / TSLAx",
+     "dex": "pumpswap",
+     "reserve_usd": 24421.9192,
+     "depth_usd": 12210.9596,
+     "volume_24h_usd": 15766.1763064369,
+     "created_at": "2026-11-15T22:58:48Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "DUwtJPMrZge9p45uV1bh7VaY1sdxxrhuToawFGH2VEgy",
+     "name": "GROKTIMUS / TSLAx",
+     "dex": "pumpswap",
+     "reserve_usd": 14847.9734,
+     "depth_usd": 7423.9867,
+     "volume_24h_usd": 6328.3041696016,
+     "created_at": "2026-11-29T18:07:35Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "router": {
+    "in_amount_raw": 4070000000,
+    "out_usdc": 14981.172483,
+    "loss": 0.00022333162646070992,
+    "price_impact_pct": 0.03246445460854797,
+    "route": [
+     "Meteora DLMM",
+     "Hadron",
+     "Manifest",
+     "Denali"
+    ],
+    "evidence": "E15"
+   },
+   "pools": [
+    {
+     "address": "8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF",
+     "name": "TSLAx / USDC",
+     "dex": "raydium-clmm",
+     "reserve_usd": 1904998.1505,
+     "depth_usd": 952499.07525,
+     "volume_24h_usd": 5102454.98421879,
+     "created_at": "2026-02-11T11:43:11Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "HHQUnUbmWLrYzkscDY1C3deEFbGtiGBGoHjpANogmvum",
+     "name": "TSLAx / USDC",
+     "dex": "raydium-clmm",
+     "reserve_usd": 318609.268,
+     "depth_usd": 159304.634,
+     "volume_24h_usd": 496336.656681954,
+     "created_at": "2025-06-27T12:59:33Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "6FQQyf7UcyU86TZC1cmAcfC4a18SJyDggEKtQfTJWmfs",
+     "name": "TSLAx / USDC",
+     "dex": "byreal",
+     "reserve_usd": 137836.2272,
+     "depth_usd": 68918.1136,
+     "volume_24h_usd": 221646.62981503,
+     "created_at": "2025-08-06T08:37:13Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "9p7abUFv31ycgu9kckvnoqMMvBy67dqTDM2m6HP9xokN",
+     "name": "TSLAx / USDC",
+     "dex": "orca",
+     "reserve_usd": 68613.9813,
+     "depth_usd": 34306.99065,
+     "volume_24h_usd": 417530.577022655,
+     "created_at": "2026-05-01T00:01:47Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "CKmjDiqBCRqR8xk5FjnFiQXuCFsGchiLv9YwYVnE5RJ8",
+     "name": "TSLAx / SOL",
+     "dex": "raydium-clmm",
+     "reserve_usd": 36603.1422,
+     "depth_usd": 18301.5711,
+     "volume_24h_usd": 82851.5985301456,
+     "created_at": "2025-06-30T20:21:29Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "CHGfdEfKFYDWGPASCsZnpkDzvpLKNEVoAb4UEorPPkGK",
+     "name": "TSLAx / SOL",
+     "dex": "meteora",
+     "reserve_usd": 18396.4379,
+     "depth_usd": 9198.21895,
+     "volume_24h_usd": 75237.6467381316,
+     "created_at": "2025-07-09T07:03:42Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "A3w2AHBj4Wo8oKucv7vY3eW9VY3QQd61YxANDujNWur2",
+     "name": "TSLAx / USDC",
+     "dex": "hadron",
+     "reserve_usd": 5824.6432,
+     "depth_usd": 2912.3216,
+     "volume_24h_usd": 215854.262247078,
+     "created_at": "2026-10-08T15:13:12Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "BCZLEgknvcyCsJ9ERRN38U4gBTNn4ftU11fEtV3XHnK2",
+     "name": "TSLAx / USDC",
+     "dex": "meteora",
+     "reserve_usd": 5399.7292,
+     "depth_usd": 2699.8646,
+     "volume_24h_usd": 7929.7900273011,
+     "created_at": "2025-07-28T21:17:32Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "candles": [
+    [
+     1794009600,
+     356.65443646766494
+    ],
+    [
+     1794096000,
+     355.47356457813027
+    ],
+    [
+     1794182400,
+     379.37649529787586
+    ],
+    [
+     1794268800,
+     380.6027619598426
+    ],
+    [
+     1794355200,
+     385.7162494442695
+    ],
+    [
+     1794441600,
+     399.1349828215813
+    ],
+    [
+     1794528000,
+     385.8503312689731
+    ],
+    [
+     1794614400,
+     382.8246903824132
+    ],
+    [
+     1794700800,
+     390.8177680296905
+    ],
+    [
+     1794787200,
+     380.53456171999903
+    ],
+    [
+     1794873600,
+     383.23366321460117
+    ],
+    [
+     1794960000,
+     384.29259455332203
+    ],
+    [
+     1795046400,
+     372.76404024185024
+    ],
+    [
+     1795132800,
+     351.04033301267066
+    ],
+    [
+     1795219200,
+     355.1165419756366
+    ],
+    [
+     1795305600,
+     360.4097815248443
+    ],
+    [
+     1795392000,
+     383.9561109211271
+    ],
+    [
+     1795478400,
+     385.2395179789362
+    ],
+    [
+     1795564800,
+     381.1481077453157
+    ],
+    [
+     1795651200,
+     384.22734886239607
+    ],
+    [
+     1795737600,
+     399.2952282171094
+    ],
+    [
+     1795824000,
+     400.38086184492886
+    ],
+    [
+     1795910400,
+     403.2885697421787
+    ],
+    [
+     1795996800,
+     413.7217242683355
+    ],
+    [
+     1796083200,
+     421.4455327222136
+    ],
+    [
+     1796169600,
+     421.44940762320425
+    ],
+    [
+     1796256000,
+     423.2627722786978
+    ],
+    [
+     1796342400,
+     406.8755028012642
+    ],
+    [
+     1796428800,
+     406.33431373597284
+    ],
+    [
+     1796515200,
+     413.28755334318447
+    ],
+    [
+     1796601600,
+     367.33516782231703
+    ]
+   ],
+   "deepest_pool_age_days": 299.21770833333335,
+   "pool_count": 8,
+   "deepest_depth_usd": 952499.07525,
+   "deepest_fee_pct": 0.25,
+   "deepest_share": 0.7631343219227564,
+   "deepest_loss": 0.01791139041275769,
+   "split_depth_usd": 1233330.3846,
+   "split_fee_pct": 0.25,
+   "split_loss": 0.01444421172166821,
+   "split_cost_usd": 216.43956498336004,
+   "max_size_usd": {
+    "1%": 12457.882672727274,
+    "2%": 25170.007848979592,
+    "5%": 64912.12550526317
+   },
+   "volume_24h_usd": 6619842.145281086,
+   "days_to_unwind": 0.022635764828141145,
+   "daily_vol": 0.03491521311219504,
+   "return_days": 30,
+   "var95_1d_usd": 860.6437241720703,
+   "max_drawdown": 0.13213447560078628,
+   "worst_day": -0.11118744116329493,
+   "router_loss": 0.00022333162646070992,
+   "exit_loss": 0.00022333162646070992,
+   "exit_source": "router quote",
+   "exit_cost_usd": 3.346517000001411,
+   "liquidity_adjusted_usd": 14981.172483,
+   "router_impact": 0.00032464454608547975,
+   "mark_gap": -0.00010131291962476983,
+   "flags": [
+    {
+     "code": "concentrated",
+     "text": "76% of usable liquidity sits in one pool."
+    },
+    {
+     "code": "router_gap",
+     "text": "The router quote loses 0.02% against the pool model's 1.44%. The quote reflects live routes right now; the model shows how cost grows with size."
+    }
+   ]
+  },
+  {
+   "mint": "jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "label": "JTO",
+   "symbol": "JTO",
+   "name": "JITO",
+   "amount": 63200.0,
+   "price_usd": 0.157654,
+   "solana": {
+    "found": true,
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "decimals": 9,
+    "supply": 985840283.9270126,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "evidence": "E3"
+   },
+   "evidence": [
+    "E1",
+    "E2",
+    "E16",
+    "E17",
+    "E18"
+   ],
+   "onchain_price_usd": 0.1580005641,
+   "aggregated_price_usd": 0.157654,
+   "mark_source": "CoinGecko aggregated price",
+   "onchain_vs_aggregated": 0.002198257576718543,
+   "decimals": 9,
+   "value_usd": 9963.7328,
+   "excluded_pools": 9,
+   "excluded_reserve_usd": 19195.6717,
+   "excluded_top": [
+    {
+     "address": "Cvg45etASWwM1E5Cy8cQapHcWcYQ2pqF5MJPSRR9nNN7",
+     "name": "JTO / PYTH",
+     "dex": "orca",
+     "reserve_usd": 9349.589,
+     "depth_usd": 4674.7945,
+     "volume_24h_usd": 13.1148167036,
+     "created_at": "2023-12-08T23:33:02Z",
+     "side": "base",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "HaQvS9tCTJoSc9Tp3TbgwM183TMKYjq8obxNNdeB6UD2",
+     "name": "JTO / tip",
+     "dex": "raydium",
+     "reserve_usd": 3790.4743,
+     "depth_usd": 1895.23715,
+     "volume_24h_usd": 19.8423630089,
+     "created_at": "2026-09-08T23:36:54Z",
+     "side": "base",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "BjdtEjiPvvcWyBGE2RhHyTkF9qgPnGDZVBhkmvyWoiMM",
+     "name": "JTO / PIGGYBANK",
+     "dex": "raydium",
+     "reserve_usd": 1765.9674,
+     "depth_usd": 882.9837,
+     "volume_24h_usd": 12.3980321378,
+     "created_at": "2026-09-23T04:02:07Z",
+     "side": "base",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "router": {
+    "in_amount_raw": 63200000000000,
+    "out_usdc": 9723.208707,
+    "loss": 0.02413995816909098,
+    "price_impact_pct": 2.4425523003014704,
+    "route": [
+     "Whirlpool",
+     "Meteora",
+     "JupLend AMM",
+     "BisonFi"
+    ],
+    "evidence": "E18"
+   },
+   "pools": [
+    {
+     "address": "G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA",
+     "name": "JTO / JitoSOL",
+     "dex": "orca",
+     "reserve_usd": 476053.4343,
+     "depth_usd": 238026.71715,
+     "volume_24h_usd": 58995.9968095923,
+     "created_at": "2026-05-01T00:03:22Z",
+     "side": "base",
+     "pair": "JitoSOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "2UhFnySoJi6c89aydGAGS7ZRemo2dbkFRhvSJqDX4gHJ",
+     "name": "JTO / SOL",
+     "dex": "orca",
+     "reserve_usd": 109236.5368,
+     "depth_usd": 54618.2684,
+     "volume_24h_usd": 18059.6083594125,
+     "created_at": "2026-05-01T00:01:14Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "4UVvSVdeth9mxpPe4nwwZseXPd2bqqDm4xVaJSve3DXw",
+     "name": "JTO / JitoSOL",
+     "dex": "orca",
+     "reserve_usd": 44783.5094,
+     "depth_usd": 22391.7547,
+     "volume_24h_usd": 935.6893138183,
+     "created_at": "2023-12-06T17:33:02Z",
+     "side": "base",
+     "pair": "JitoSOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "93MjUKNKxazKmgS3GBX2Gj2BttEjJUyi7NYeyDHdHSc2",
+     "name": "JTO / USDC",
+     "dex": "orca",
+     "reserve_usd": 14076.0061,
+     "depth_usd": 7038.00305,
+     "volume_24h_usd": 337.9710188084,
+     "created_at": "2023-12-06T17:33:02Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "J9mZ7bACwmutrVq5DgcAjMVFiq4AyMDq5DjwGBgNFtai",
+     "name": "JTO / JitoSOL",
+     "dex": "meteora",
+     "reserve_usd": 12534.6462,
+     "depth_usd": 6267.3231,
+     "volume_24h_usd": 87.3328604046,
+     "created_at": "2024-03-20T03:23:17Z",
+     "side": "base",
+     "pair": "JitoSOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "JVoPtWWDsRcLvQosu5fWc2CaNF6jEtJzbxdPtcEuvZo",
+     "name": "JTO / SOL 1%",
+     "dex": "raydium-clmm",
+     "reserve_usd": 11926.0699,
+     "depth_usd": 5963.03495,
+     "volume_24h_usd": 505.6839654066,
+     "created_at": "2024-02-08T02:04:35Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "GZcP3ANuTD15ZrYaF1RacomBKXVCCKvXYyWVDaEDqkKi",
+     "name": "JTO / SOL",
+     "dex": "meteora",
+     "reserve_usd": 3550.5012,
+     "depth_usd": 1775.2506,
+     "volume_24h_usd": 90.1720770465,
+     "created_at": "2024-07-20T19:10:00Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "AwBhvNXf5X5hNbC1jAqrJ7Stx5xLuG97xDjJ9PNy1h65",
+     "name": "JTO / USDC",
+     "dex": "orca",
+     "reserve_usd": 1455.5793,
+     "depth_usd": 727.78965,
+     "volume_24h_usd": 548.1316180823,
+     "created_at": "2023-12-07T02:05:43Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "G3rceWMaDfkaekf2VL7BtKEY4YiujjiM5J1nKCMzMEBG",
+     "name": "JTO / SOL",
+     "dex": "orca",
+     "reserve_usd": 1247.7391,
+     "depth_usd": 623.86955,
+     "volume_24h_usd": 52.3300309284,
+     "created_at": "2026-10-23T15:16:03Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "2x6oDcyFpWqogTMxbbTAHHMqAsefFdApDdpiTJbgzPHQ",
+     "name": "JTO / SOL",
+     "dex": "orca",
+     "reserve_usd": 805.9304,
+     "depth_usd": 402.9652,
+     "volume_24h_usd": 5.3480109686,
+     "created_at": "2023-12-06T17:33:02Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "7ojPW1fd2ta84A6twN16c2H4EVaJ9NEBgzXxnqWPYjby",
+     "name": "JTO / SOL",
+     "dex": "raydium",
+     "reserve_usd": 727.5419,
+     "depth_usd": 363.77095,
+     "volume_24h_usd": 20.6127432277,
+     "created_at": "2025-07-04T15:31:22Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "candles": [
+    [
+     1794009600,
+     0.3364255322155529
+    ],
+    [
+     1794096000,
+     0.3206368377694932
+    ],
+    [
+     1794182400,
+     0.33602294143922884
+    ],
+    [
+     1794268800,
+     0.3334059172174971
+    ],
+    [
+     1794355200,
+     0.3273066635464655
+    ],
+    [
+     1794441600,
+     0.32026309607350767
+    ],
+    [
+     1794528000,
+     0.3077367595401428
+    ],
+    [
+     1794614400,
+     0.2677689225314763
+    ],
+    [
+     1794700800,
+     0.27170278773837014
+    ],
+    [
+     1794787200,
+     0.26406802191433626
+    ],
+    [
+     1794873600,
+     0.26587920158238765
+    ],
+    [
+     1794960000,
+     0.2555169182161152
+    ],
+    [
+     1795046400,
+     0.25194541298752177
+    ],
+    [
+     1795132800,
+     0.2249165744338713
+    ],
+    [
+     1795219200,
+     0.2212486622745773
+    ],
+    [
+     1795305600,
+     0.23338160835349012
+    ],
+    [
+     1795392000,
+     0.2371376690823498
+    ],
+    [
+     1795478400,
+     0.23209355537652662
+    ],
+    [
+     1795564800,
+     0.22853022480592006
+    ],
+    [
+     1795651200,
+     0.23094637121086484
+    ],
+    [
+     1795737600,
+     0.23908967190409336
+    ],
+    [
+     1795824000,
+     0.2249386940607788
+    ],
+    [
+     1795910400,
+     0.223247752382586
+    ],
+    [
+     1795996800,
+     0.237519368196715
+    ],
+    [
+     1796083200,
+     0.2325648515819847
+    ],
+    [
+     1796169600,
+     0.22818577273003354
+    ],
+    [
+     1796256000,
+     0.21214236129764177
+    ],
+    [
+     1796342400,
+     0.15719617495465682
+    ],
+    [
+     1796428800,
+     0.15648964446541144
+    ],
+    [
+     1796515200,
+     0.1626491891800966
+    ],
+    [
+     1796601600,
+     0.1580005640716378
+    ]
+   ],
+   "deepest_pool_age_days": 220.7037037037037,
+   "pool_count": 11,
+   "deepest_depth_usd": 238026.71715,
+   "deepest_fee_pct": 0.25,
+   "deepest_share": 0.7038072111451609,
+   "deepest_loss": 0.04248126668980512,
+   "split_depth_usd": 328342.0664,
+   "split_fee_pct": 0.25,
+   "split_loss": 0.03180693605896112,
+   "split_cost_usd": 316.91581207817364,
+   "max_size_usd": {
+    "1%": 3316.5865292929298,
+    "2%": 6700.858497959184,
+    "5%": 17281.161389473687
+   },
+   "volume_24h_usd": 79638.8768076962,
+   "days_to_unwind": 1.251114179329701,
+   "daily_vol": 0.0680656930661246,
+   "return_days": 30,
+   "var95_1d_usd": 1115.6198827273806,
+   "max_drawdown": 0.5348461116050307,
+   "worst_day": -0.25900619756887633,
+   "router_loss": 0.02413995816909098,
+   "exit_loss": 0.02413995816909098,
+   "exit_source": "router quote",
+   "exit_cost_usd": 240.52409299999974,
+   "liquidity_adjusted_usd": 9723.208707,
+   "router_impact": 0.024425523003014704,
+   "mark_gap": -0.0002855648339237238,
+   "flags": [
+    {
+     "code": "thin",
+     "text": "Selling the whole position into the deepest pool costs about 4.2% (over 2%)."
+    },
+    {
+     "code": "slow_unwind",
+     "text": "At 10% of daily volume, selling takes 1.3 days."
+    }
+   ]
+  },
+  {
+   "mint": "CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+   "label": "Pois",
+   "symbol": "Pois",
+   "name": "Pois",
+   "amount": 3540000.0,
+   "price_usd": 0.00216872,
+   "solana": {
+    "found": true,
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "decimals": 6,
+    "supply": 998376822.123403,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "evidence": "E3"
+   },
+   "evidence": [
+    "E1",
+    "E2",
+    "E19",
+    "E20",
+    "E21"
+   ],
+   "onchain_price_usd": 0.002172898925,
+   "aggregated_price_usd": 0.00216872,
+   "mark_source": "CoinGecko aggregated price",
+   "onchain_vs_aggregated": 0.0019269084990225505,
+   "decimals": 6,
+   "value_usd": 7677.2688,
+   "excluded_pools": 16,
+   "excluded_reserve_usd": 48436.0949,
+   "excluded_top": [
+    {
+     "address": "9C2rpgPP9DyCB5oMd2Z1hGqQk71GeCBKyFfXt85M7Z9h",
+     "name": "LOIS / Pois",
+     "dex": "pump-fun",
+     "reserve_usd": 13818.8805,
+     "depth_usd": 6909.44025,
+     "volume_24h_usd": 761.0381935725,
+     "created_at": "2026-11-17T04:45:28Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "FPLehcMrBJmkqjugK19eScapxand7ymVTMqEG1pVpHH5",
+     "name": "PATRICK / Pois",
+     "dex": "pump-fun",
+     "reserve_usd": 6285.2143,
+     "depth_usd": 3142.60715,
+     "volume_24h_usd": 486.7142633206,
+     "created_at": "2026-12-01T02:04:59Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "BJ47Ujk31QquTRqmkwE9D23TrByBuGHcismeKwB51Xev",
+     "name": "POISKART / Pois",
+     "dex": "pump-fun",
+     "reserve_usd": 5436.0012,
+     "depth_usd": 2718.0006,
+     "volume_24h_usd": 1354.2597719512,
+     "created_at": "2026-12-03T14:01:36Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "router": {
+    "in_amount_raw": 3540000000000,
+    "out_usdc": 7392.764719,
+    "loss": 0.03705798095801982,
+    "price_impact_pct": 4.297094615061895,
+    "route": [
+     "Meteora DLMM",
+     "Pump.fun Amm",
+     "BisonFi"
+    ],
+    "evidence": "E21"
+   },
+   "pools": [
+    {
+     "address": "Ds9jNxgMP9thE16T3336o812wdEPMFM9sUtQJa27MMGF",
+     "name": "Pois / SOL",
+     "dex": "meteora",
+     "reserve_usd": 195882.0974,
+     "depth_usd": 97941.0487,
+     "volume_24h_usd": 246121.777524532,
+     "created_at": "2025-09-25T07:35:45Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "3qCiZdvg6GeU9jr3f57het9FDVuKej4zv5ZeJhmDmpXL",
+     "name": "Pois / SOL",
+     "dex": "pumpswap",
+     "reserve_usd": 130927.8577,
+     "depth_usd": 65463.92885,
+     "volume_24h_usd": 823322.618837248,
+     "created_at": "2025-09-25T05:26:21Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "FfuihjSNbeL2sT2Wk5eGtJHEJjmgVee9dXPhpWmn4yRc",
+     "name": "Pois / USDC",
+     "dex": "meteora",
+     "reserve_usd": 13115.2888,
+     "depth_usd": 6557.6444,
+     "volume_24h_usd": 22200.6842920035,
+     "created_at": "2026-12-01T03:00:20Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "2j5WgEu5RBFGqym6qBk5YmSj22BRN3hycwKSyyf7Lv1B",
+     "name": "Pois / USDC",
+     "dex": "meteora",
+     "reserve_usd": 4143.7058,
+     "depth_usd": 2071.8529,
+     "volume_24h_usd": 2464.4010310777,
+     "created_at": "2026-12-04T08:19:35Z",
+     "side": "base",
+     "pair": "USDC",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "candles": [
+    [
+     1794700800,
+     0.0001105508169832326
+    ],
+    [
+     1794873600,
+     0.00020303277807005304
+    ],
+    [
+     1795824000,
+     0.00035928673383000783
+    ],
+    [
+     1795910400,
+     0.0005032523214232796
+    ],
+    [
+     1795996800,
+     0.0005885024502432218
+    ],
+    [
+     1796083200,
+     0.0009839827775530014
+    ],
+    [
+     1796169600,
+     0.0008177349806491772
+    ],
+    [
+     1796256000,
+     0.0008842657717124376
+    ],
+    [
+     1796342400,
+     0.0021101969242883784
+    ],
+    [
+     1796428800,
+     0.0017797303878306706
+    ],
+    [
+     1796515200,
+     0.001889898762655277
+    ],
+    [
+     1796601600,
+     0.0021496245668484967
+    ]
+   ],
+   "deepest_pool_age_days": 438.3895601851852,
+   "pool_count": 4,
+   "deepest_depth_usd": 97941.0487,
+   "deepest_fee_pct": 0.25,
+   "deepest_share": 0.569310591876405,
+   "deepest_loss": 0.07483895628909587,
+   "split_depth_usd": 172034.47485,
+   "split_fee_pct": 0.25,
+   "split_loss": 0.04501111366948529,
+   "split_cost_usd": 345.56241862799294,
+   "max_size_usd": {
+    "1%": 1737.721968181818,
+    "2%": 3510.90765,
+    "5%": 9054.446044736842
+   },
+   "volume_24h_usd": 1094109.4816848612,
+   "days_to_unwind": 0.07016910947684576,
+   "daily_vol": 0.3380897579343618,
+   "return_days": 11,
+   "var95_1d_usd": 4269.771788060952,
+   "max_drawdown": 0.16895397022827408,
+   "worst_day": -0.16895397022827408,
+   "router_loss": 0.03705798095801982,
+   "exit_loss": 0.03705798095801982,
+   "exit_source": "router quote",
+   "exit_cost_usd": 284.50408099999964,
+   "liquidity_adjusted_usd": 7392.764719,
+   "router_impact": 0.04297094615061895,
+   "mark_gap": -0.00591296519259913,
+   "flags": [
+    {
+     "code": "thin",
+     "text": "Selling the whole position into the deepest pool costs about 7.5% (over 2%)."
+    },
+    {
+     "code": "volatile",
+     "text": "Daily volatility is 33.8% (over 8%)."
+    }
+   ]
+  },
+  {
+   "mint": "EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "label": "USDC",
+   "symbol": "USDC",
+   "name": "USD Coin",
+   "amount": 4990.0,
+   "price_usd": 0.999936,
+   "solana": {
+    "found": true,
+    "program": "TokenkegQfeZyiNwAJbNbGKPFXCWuBvf9Ss623VQ5DA",
+    "decimals": 6,
+    "supply": 8612553971.970215,
+    "mint_authority": "BJE5MMbqXjVwjAF7oxwPYXnTXDyspzZyt4vwenNw5ruG",
+    "freeze_authority": "7dGbd2QZcCKcTndnHcTL8q7SMVXAkp688NTQYwrRCrar",
+    "evidence": "E3"
+   },
+   "evidence": [
+    "E1",
+    "E2"
+   ],
+   "onchain_price_usd": 1.0023388033,
+   "aggregated_price_usd": 0.999936,
+   "mark_source": "CoinGecko aggregated price",
+   "onchain_vs_aggregated": 0.0024029570892536434,
+   "decimals": 6,
+   "value_usd": 4989.6806400000005,
+   "pool_count": 1,
+   "deepest_depth_usd": 1000000000000.0,
+   "deepest_fee_pct": 0.0,
+   "deepest_share": 1.0,
+   "deepest_loss": 4.989680779665662e-09,
+   "split_depth_usd": 1000000000000.0,
+   "split_fee_pct": 0.0,
+   "split_loss": 4.989680779665662e-09,
+   "split_cost_usd": 2.489691358607786e-05,
+   "max_size_usd": {
+    "1%": 10101010101.010101,
+    "2%": 20408163265.30612,
+    "5%": 52631578947.36842
+   },
+   "volume_24h_usd": 1000000000000.0,
+   "days_to_unwind": 4.9896806400000005e-08,
+   "daily_vol": 0.0,
+   "return_days": 6,
+   "var95_1d_usd": 0.0,
+   "max_drawdown": 0.0,
+   "worst_day": 0.0,
+   "router_loss": null,
+   "exit_loss": 4.989680779665662e-09,
+   "exit_source": "pool model",
+   "exit_cost_usd": 2.489691358607786e-05,
+   "liquidity_adjusted_usd": 4989.680615103087,
+   "router_impact": null,
+   "mark_gap": null,
+   "flags": [],
+   "pools": [],
+   "note": "USDC is the exit currency; no exit cost applied."
+  },
+  {
+   "mint": "38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+   "label": "JIMMY",
+   "symbol": "JIMMY",
+   "name": "Jimmy Rustles",
+   "amount": 23100000.0,
+   "price_usd": 0.00012796,
+   "solana": {
+    "found": true,
+    "program": "TokenzQdBNbLqP5VEhdkAS6EPFLC1PHnBqCXEpPxuEb",
+    "decimals": 6,
+    "supply": 933780405.988593,
+    "mint_authority": null,
+    "freeze_authority": null,
+    "evidence": "E3"
+   },
+   "evidence": [
+    "E1",
+    "E2",
+    "E22",
+    "E23",
+    "E24"
+   ],
+   "onchain_price_usd": 0.0001274334309,
+   "aggregated_price_usd": 0.00012796,
+   "mark_source": "CoinGecko aggregated price",
+   "onchain_vs_aggregated": -0.004115107064707746,
+   "decimals": 6,
+   "value_usd": 2955.8759999999997,
+   "excluded_pools": 15,
+   "excluded_reserve_usd": 96730.4533,
+   "excluded_top": [
+    {
+     "address": "BQndrWsmBGQjZjQ744PRYjFnfYopFMLhYb6WoweUz2Fp",
+     "name": "APED / JIMMY",
+     "dex": "pump-fun",
+     "reserve_usd": 21426.9174,
+     "depth_usd": 10713.4587,
+     "volume_24h_usd": 0.0,
+     "created_at": "2026-11-23T21:46:27Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "Ctco3BhHt9cNDD9Wy8d5eYXUBTxicWRUT2jaq7tV312y",
+     "name": "CATCOIN / JIMMY",
+     "dex": "pump-fun",
+     "reserve_usd": 11813.2415,
+     "depth_usd": 5906.62075,
+     "volume_24h_usd": 0.0,
+     "created_at": "2026-11-23T21:19:38Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "72QgRAZzmAkZYzPnKqiFh5Bx7Zt8Fi5zatSfFuWG5i7e",
+     "name": "Harambe / JIMMY",
+     "dex": "pump-fun",
+     "reserve_usd": 10971.4469,
+     "depth_usd": 5485.72345,
+     "volume_24h_usd": 0.0,
+     "created_at": "2026-11-23T21:43:51Z",
+     "side": "quote",
+     "pair": null,
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "router": {
+    "in_amount_raw": 23100000000000,
+    "out_usdc": 2465.02078,
+    "loss": 0.16606082934466804,
+    "price_impact_pct": 14.899357168045036,
+    "route": [
+     "Pump.fun Amm",
+     "BisonFi",
+     "Hadron"
+    ],
+    "evidence": "E24"
+   },
+   "pools": [
+    {
+     "address": "FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ",
+     "name": "JIMMY / SOL",
+     "dex": "pumpswap",
+     "reserve_usd": 32742.7697,
+     "depth_usd": 16371.38485,
+     "volume_24h_usd": 78094.1218635948,
+     "created_at": "2026-11-23T21:11:11Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "G98goGd6wq2T9JPqsP4kxHWpFimg4zAMWZPmbzBkKyaw",
+     "name": "JIMMY / SOL",
+     "dex": "raydium-clmm",
+     "reserve_usd": 5547.6873,
+     "depth_usd": 2773.84365,
+     "volume_24h_usd": 0.0,
+     "created_at": "2026-11-25T21:51:50Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "E4hubXJx4vtJebyVqat4Q2WKTXGPHjCa16iqcBg8YEok",
+     "name": "JIMMY / SOL",
+     "dex": "meteora",
+     "reserve_usd": 911.2302,
+     "depth_usd": 455.6151,
+     "volume_24h_usd": 2610.8279891016,
+     "created_at": "2026-11-23T22:11:03Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    },
+    {
+     "address": "8W4qk5sGUpMkj76trXzhExtrjkkrUVWygcMkKWWZyHdj",
+     "name": "JIMMY / SOL",
+     "dex": "meteora",
+     "reserve_usd": 114.7899,
+     "depth_usd": 57.39495,
+     "volume_24h_usd": 533.7508813917,
+     "created_at": "2026-11-24T15:28:08Z",
+     "side": "base",
+     "pair": "SOL",
+     "fee_pct": 0.25,
+     "fee_source": "assumed"
+    }
+   ],
+   "candles": [
+    [
+     1795392000,
+     0.0002750987210907961
+    ],
+    [
+     1795478400,
+     0.0012577044327384765
+    ],
+    [
+     1795564800,
+     0.0008192070843962228
+    ],
+    [
+     1795651200,
+     0.0005767507643509978
+    ],
+    [
+     1795737600,
+     0.0008527972119433273
+    ],
+    [
+     1795824000,
+     0.0005998185102066156
+    ],
+    [
+     1795910400,
+     0.0005621179054845994
+    ],
+    [
+     1795996800,
+     0.000527448517130751
+    ],
+    [
+     1796083200,
+     0.0002655686610840225
+    ],
+    [
+     1796169600,
+     0.00022014692156086693
+    ],
+    [
+     1796256000,
+     0.00014366376858680982
+    ],
+    [
+     1796342400,
+     0.00011392663952512666
+    ],
+    [
+     1796428800,
+     0.00019652486112634458
+    ],
+    [
+     1796515200,
+     0.00014095522668213808
+    ],
+    [
+     1796601600,
+     0.0001274334308811179
+    ]
+   ],
+   "deepest_pool_age_days": 13.823287037037037,
+   "pool_count": 4,
+   "deepest_depth_usd": 16371.38485,
+   "deepest_fee_pct": 0.25,
+   "deepest_share": 0.8328001925686266,
+   "deepest_loss": 0.15473264533535303,
+   "split_depth_usd": 19658.238550000002,
+   "split_fee_pct": 0.25,
+   "split_loss": 0.13259912370937754,
+   "split_cost_usd": 391.94656739358004,
+   "max_size_usd": {
+    "1%": 198.56806616161617,
+    "2%": 401.1885418367347,
+    "5%": 1034.6441342105265
+   },
+   "volume_24h_usd": 81238.7007340881,
+   "days_to_unwind": 0.3638507230285752,
+   "daily_vol": 0.5560668444884169,
+   "return_days": 14,
+   "var95_1d_usd": 2703.828332831327,
+   "max_drawdown": 0.90941700087908,
+   "worst_day": -0.4965031610503329,
+   "router_loss": 0.16606082934466804,
+   "exit_loss": 0.16606082934466804,
+   "exit_source": "router quote",
+   "exit_cost_usd": 490.8552199999999,
+   "liquidity_adjusted_usd": 2465.02078,
+   "router_impact": 0.14899357168045035,
+   "mark_gap": 0.017067257664217683,
+   "flags": [
+    {
+     "code": "thin",
+     "text": "Selling the whole position into the deepest pool costs about 15.5% (over 2%)."
+    },
+    {
+     "code": "concentrated",
+     "text": "83% of usable liquidity sits in one pool."
+    },
+    {
+     "code": "volatile",
+     "text": "Daily volatility is 55.6% (over 8%)."
+    },
+    {
+     "code": "router_gap",
+     "text": "The router quote loses 16.61% against the pool model's 13.26%. The quote reflects live routes right now; the model shows how cost grows with size."
+    },
+    {
+     "code": "mark_gap",
+     "text": "Before price impact, the router pays 1.71% less than the CoinGecko mark."
+    }
+   ]
+  }
+ ],
+ "portfolio": {
+  "value_usd": 115065.80924,
+  "exit_cost_usd": 1404.4057578969164,
+  "exit_cost_share": 0.012205239481414143,
+  "liquidity_adjusted_usd": 113661.40348210308,
+  "var95_1d_usd_sum": 15499.016365698626,
+  "largest_share": 0.25618730876445706
+ },
+ "evidence": [
+  {
+   "id": "E1",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/tokens/multi/So11111111111111111111111111111111111111112,JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN,EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm,XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB,jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL,CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump,38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump,EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:38Z (recorded)",
+   "mode": "mock",
+   "sha256": "da30686bbbad3d1a"
+  },
+  {
+   "id": "E2",
+   "source": "coingecko-core",
+   "endpoint": "/simple/token_price/solana?contract_addresses=So11111111111111111111111111111111111111112%2CJUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN%2CEKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm%2CXsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB%2Cjtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL%2CCM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump%2C38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump%2CEPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&vs_currencies=usd",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:38Z (recorded)",
+   "mode": "mock",
+   "sha256": "ca66b30ce7d92a1e"
+  },
+  {
+   "id": "E3",
+   "source": "solana-rpc",
+   "endpoint": "rpc getMultipleAccounts [[\"So11111111111111111111111111111111111111112\", \"JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN\", \"EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm\", \"XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB\", \"jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL\", \"CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump\", \"38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump\", \"EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v\"]]",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:38Z (recorded)",
+   "mode": "mock",
+   "sha256": "e2628866125575e2"
+  },
+  {
+   "id": "E4",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/tokens/So11111111111111111111111111111111111111112/pools?page=1",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:39Z (recorded)",
+   "mode": "mock",
+   "sha256": "f790dd649c77777e"
+  },
+  {
+   "id": "E5",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/pools/Czfq3xZZDmsdGdUyrNLtRhGc47cXcZtLG4crryfu44zE/ohlcv/day?currency=usd&limit=31&token=So11111111111111111111111111111111111111112",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:39Z (recorded)",
+   "mode": "mock",
+   "sha256": "5b30591b4aba2878"
+  },
+  {
+   "id": "E6",
+   "source": "jupiter",
+   "endpoint": "/swap/v1/quote?amount=490000000000&inputMint=So11111111111111111111111111111111111111112&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&slippageBps=50",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:39Z (recorded)",
+   "mode": "mock",
+   "sha256": "78041c3841b03afe"
+  },
+  {
+   "id": "E7",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/tokens/JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN/pools?page=1",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:39Z (recorded)",
+   "mode": "mock",
+   "sha256": "43147d0d5dbb0ca4"
+  },
+  {
+   "id": "E8",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/pools/C8Gr6AUuq9hEdSYJzoEpNcdjpojPZwqG5MtQbeouNNwg/ohlcv/day?currency=usd&limit=31&token=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:40Z (recorded)",
+   "mode": "mock",
+   "sha256": "44edd8460d9970dd"
+  },
+  {
+   "id": "E9",
+   "source": "jupiter",
+   "endpoint": "/swap/v1/quote?amount=123000000000&inputMint=JUPyiwrYJFskUPiHa7hkeR8VUtAeFoSYbKedZNsDvCN&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&slippageBps=50",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:40Z (recorded)",
+   "mode": "mock",
+   "sha256": "18573287582463d3"
+  },
+  {
+   "id": "E10",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/tokens/EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm/pools?page=1",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:40Z (recorded)",
+   "mode": "mock",
+   "sha256": "cf5958dfa6656f46"
+  },
+  {
+   "id": "E11",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/pools/EP2ib6dYdEeqD8MfE2ezHCxX3kP3K2eLKkirfPm5eyMx/ohlcv/day?currency=usd&limit=31&token=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:40Z (recorded)",
+   "mode": "mock",
+   "sha256": "8699ca3dbad7570d"
+  },
+  {
+   "id": "E12",
+   "source": "jupiter",
+   "endpoint": "/swap/v1/quote?amount=162000000000&inputMint=EKpQGSJtjMFqKZ9KQanSqYXRcF8fBopzLHYxdM65zcjm&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&slippageBps=50",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:40Z (recorded)",
+   "mode": "mock",
+   "sha256": "8e2d6200011c065d"
+  },
+  {
+   "id": "E13",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/tokens/XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB/pools?page=1",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:41Z (recorded)",
+   "mode": "mock",
+   "sha256": "fda1a611c1254328"
+  },
+  {
+   "id": "E14",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/pools/8aDaBQkTrS6HVMjyc6EZebgdiaXhLYGriDWKWWp1NpFF/ohlcv/day?currency=usd&limit=31&token=XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:41Z (recorded)",
+   "mode": "mock",
+   "sha256": "ef81a1aff3e7e747"
+  },
+  {
+   "id": "E15",
+   "source": "jupiter",
+   "endpoint": "/swap/v1/quote?amount=4070000000&inputMint=XsDoVfqeBukxuZHWhdvWHBhgEHjGNst4MLodqsJHzoB&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&slippageBps=50",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:41Z (recorded)",
+   "mode": "mock",
+   "sha256": "c0546f02dceccc20"
+  },
+  {
+   "id": "E16",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/tokens/jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL/pools?page=1",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:42Z (recorded)",
+   "mode": "mock",
+   "sha256": "c48f9409e54087a1"
+  },
+  {
+   "id": "E17",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/pools/G2FiE1yn9N9ZJx5e1E2LxxMnHvb1H3hCuHLPfKJ98smA/ohlcv/day?currency=usd&limit=31&token=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:42Z (recorded)",
+   "mode": "mock",
+   "sha256": "51dd95415be0afab"
+  },
+  {
+   "id": "E18",
+   "source": "jupiter",
+   "endpoint": "/swap/v1/quote?amount=63200000000000&inputMint=jtojtomepa8beP8AuQc6eXt5FriJwfFMwQx2v2f9mCL&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&slippageBps=50",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:42Z (recorded)",
+   "mode": "mock",
+   "sha256": "2474596368e74582"
+  },
+  {
+   "id": "E19",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/tokens/CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump/pools?page=1",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:42Z (recorded)",
+   "mode": "mock",
+   "sha256": "520c20b4e1841614"
+  },
+  {
+   "id": "E20",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/pools/Ds9jNxgMP9thE16T3336o812wdEPMFM9sUtQJa27MMGF/ohlcv/day?currency=usd&limit=31&token=CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:42Z (recorded)",
+   "mode": "mock",
+   "sha256": "edf969bdbcbed287"
+  },
+  {
+   "id": "E21",
+   "source": "jupiter",
+   "endpoint": "/swap/v1/quote?amount=3540000000000&inputMint=CM65K38bqGePYkNQBjGRRDYMhyxgh9xTQg2HPQTFpump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&slippageBps=50",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:43Z (recorded)",
+   "mode": "mock",
+   "sha256": "ffb3f44a98c6b008"
+  },
+  {
+   "id": "E22",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/tokens/38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump/pools?page=1",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:43Z (recorded)",
+   "mode": "mock",
+   "sha256": "25fca8881e493246"
+  },
+  {
+   "id": "E23",
+   "source": "coingecko",
+   "endpoint": "/networks/solana/pools/FnHWfV49ywCtGCDTyf34AVN8BiXxcgXUKqLctkrkP1gQ/ohlcv/day?currency=usd&limit=31&token=38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:43Z (recorded)",
+   "mode": "mock",
+   "sha256": "b9207a05afb8b7a5"
+  },
+  {
+   "id": "E24",
+   "source": "jupiter",
+   "endpoint": "/swap/v1/quote?amount=23100000000000&inputMint=38M2z4UCfZEkUHFzD48vhKQhFhNyRGto8pZbLjNipump&outputMint=EPjFWdd5AufqSSqeM2qN1xzybapC8G4wEGGkZwyTDt1v&slippageBps=50",
+   "status": 200,
+   "fetched_at": "2026-12-07T16:56:43Z (recorded)",
+   "mode": "mock",
+   "sha256": "b6cedacc91aea1e5"
+  }
+ ]
+}

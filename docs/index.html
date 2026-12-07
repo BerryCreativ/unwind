@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Unwind: what a Solana position is worth if you sell it</title>
+<meta name="description" content="Exit cost, size limits and one-day risk for Solana token positions, from CoinGecko onchain data, Solana mint accounts and live router quotes.">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <h1>Unwind</h1>
+    <p class="lede">What a Solana position is worth if you actually sell it: exit cost by size, the largest sale each pool can take, and how much the position can move in a day.</p>
+    <div class="modebar">
+      <span id="mode" class="pill">Loading…</span>
+      <button id="live">Refresh with live data</button>
+      <span id="progress" class="muted"></span>
+    </div>
+  </div>
+</header>
+<main class="wrap">
+  <section class="cards" id="cards"></section>
+  <section>
+    <h2>Positions</h2>
+    <p class="muted">Edit an amount to resize a position. Exit cost and risk recompute from the same pool data. The router column is a read-only Jupiter quote for the full amount; press <b>quote</b> to fetch it for a new size.</p>
+    <div class="tablewrap"><table id="tbl">
+      <thead><tr>
+        <th>Token</th><th>Amount</th><th>Value</th><th>Exit cost<br><span>deepest pool</span></th><th>Exit cost<br><span>split</span></th>
+        <th>Router quote<br><span>loss vs mark</span></th><th>Max sale<br><span>at 1% impact</span></th><th>Daily vol</th><th>1-day VaR<br><span>95%</span></th><th>Days to<br><span>unwind</span></th><th>Flags</th>
+      </tr></thead>
+      <tbody></tbody>
+    </table></div>
+    <form id="add" class="add">
+      <input id="addMint" placeholder="Add a Solana token mint address" size="46" required pattern="[1-9A-HJ-NP-Za-km-z]{32,44}">
+      <input id="addAmt" placeholder="Amount" size="12" required>
+      <button>Add (live)</button>
+    </form>
+  </section>
+  <section id="detail" class="detail"></section>
+  <section class="how">
+    <h2>How the numbers are made</h2>
+    <ul>
+      <li><b>Mark price:</b> CoinGecko's aggregated price when the token is listed, otherwise its onchain price. Live refresh in the browser uses the onchain price.</li>
+      <li><b>Exit pools:</b> only pools that pay out SOL, a SOL staking token or a dollar stablecoin count. Pools paired with other tokens are shown as excluded, because their listed reserve is often a thin token valued at its own price.</li>
+      <li><b>Exit cost:</b> constant-product model. Token-side depth is half a pool's USD reserve. Selling <i>V</i> after fee <i>f</i> into depth <i>D</i> returns <i>V(1-f)·D / (D + V(1-f))</i>. "Split" spreads the sale over the five deepest exit pools in proportion to depth. Fee is 0.25% where CoinGecko gives none.</li>
+      <li><b>Router check:</b> concentrated-liquidity pools don't follow that curve exactly, so every position also gets a read-only Jupiter quote for the full amount into USDC. Large gaps are flagged.</li>
+      <li><b>Risk:</b> daily volatility from the deepest exit pool's daily OHLCV (up to 31 days). 1-day VaR 95% = 1.645 × daily vol × value. Tails are fatter than normal, so the worst day in the window is shown in each detail view.</li>
+      <li><b>Days to unwind:</b> selling 10% of the token's 24-hour exit-pool volume per day.</li>
+      <li>Nothing here signs or sends a transaction. It measures; it doesn't advise.</li>
+    </ul>
+  </section>
+</main>
+<footer>
+  <div class="wrap attrib">
+    <span>Data provided by</span>
+    <a href="https://www.coingecko.com/en/api" target="_blank" rel="noopener"><img src="brand/CG-Lockup-2.svg" alt="CoinGecko" width="140"></a>
+    <span>On-chain data provided by</span>
+    <a href="https://www.geckoterminal.com" target="_blank" rel="noopener"><img src="brand/GT-Lockup.svg" alt="GeckoTerminal" width="150"></a>
+  </div>
+  <div class="wrap muted small">Mint data from Solana mainnet. Router quotes from Jupiter. Built by Berry Creative LLC. <a href="https://github.com/BerryCreativ/unwind">Source on GitHub</a></div>
+</footer>
+<script src="model.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
